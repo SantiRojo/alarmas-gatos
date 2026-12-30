@@ -1,0 +1,133 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Cuidado de los gatos//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Cuidado de los gatos
+BEGIN:VTIMEZONE
+TZID:America/Argentina/Cordoba
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:-0300
+TZOFFSETTO:-0300
+TZNAME:-03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:mari-gatos-20261231-1000@cuidado
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=America/Argentina/Cordoba:20261231T100000
+DTEND;TZID=America/Argentina/Cordoba:20261231T101500
+SUMMARY:🐾 Comida de los gatos (10:00)
+DESCRIPTION:Un pocillo a cada uno. Zeus solo en la pieza\, los otros 3 en el living. Agua limpia y piedritas.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Comida de los gatos (10:00)
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mari-gatos-20261231-1700@cuidado
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=America/Argentina/Cordoba:20261231T170000
+DTEND;TZID=America/Argentina/Cordoba:20261231T171000
+SUMMARY:🐾 Sacarle la comida a Michi (17:00)
+DESCRIPTION:Sacale el tarrito de comida a Michi.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sacarle la comida a Michi (17:00)
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mari-gatos-20261231-1800@cuidado
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=America/Argentina/Cordoba:20261231T180000
+DTEND;TZID=America/Argentina/Cordoba:20261231T181500
+SUMMARY:🐾 Antibiótico de Michi + cena (18:00)
+DESCRIPTION:0\,7 ml de antibiótico y enseguida una jeringa de agua. Después la comida de los 4 gatos.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Antibiótico de Michi + cena (18:00)
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mari-gatos-20261231-1900@cuidado
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=America/Argentina/Cordoba:20261231T190000
+DTEND;TZID=America/Argentina/Cordoba:20261231T191000
+SUMMARY:🐾 Devolverle la comida a Michi (19:00)
+DESCRIPTION:Devolvele el tarrito y cerrá el baño con llave.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Devolverle la comida a Michi (19:00)
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mari-gatos-20270101-1000@cuidado
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=America/Argentina/Cordoba:20270101T100000
+DTEND;TZID=America/Argentina/Cordoba:20270101T101500
+SUMMARY:🐾 Comida de los gatos (10:00)
+DESCRIPTION:Un pocillo a cada uno. Zeus solo en la pieza\, los otros 3 en el living. Agua limpia y piedritas.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Comida de los gatos (10:00)
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mari-gatos-20270101-1700@cuidado
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=America/Argentina/Cordoba:20270101T170000
+DTEND;TZID=America/Argentina/Cordoba:20270101T171000
+SUMMARY:🐾 Sacarle la comida a Michi (17:00)
+DESCRIPTION:Sacale el tarrito de comida a Michi.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sacarle la comida a Michi (17:00)
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mari-gatos-20270101-1800@cuidado
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=America/Argentina/Cordoba:20270101T180000
+DTEND;TZID=America/Argentina/Cordoba:20270101T181500
+SUMMARY:🐾 Antibiótico de Michi + cena (18:00)
+DESCRIPTION:0\,7 ml de antibiótico y enseguida una jeringa de agua. Después la comida de los 4 gatos.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Antibiótico de Michi + cena (18:00)
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mari-gatos-20270101-1900@cuidado
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=America/Argentina/Cordoba:20270101T190000
+DTEND;TZID=America/Argentina/Cordoba:20270101T191000
+SUMMARY:🐾 Devolverle la comida a Michi (19:00)
+DESCRIPTION:Devolvele el tarrito y cerrá el baño con llave.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Devolverle la comida a Michi (19:00)
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mari-gatos-20270102-1000@cuidado
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=America/Argentina/Cordoba:20270102T100000
+DTEND;TZID=America/Argentina/Cordoba:20270102T101500
+SUMMARY:🐾 Comida de los gatos (10:00)
+DESCRIPTION:Un pocillo a cada uno. Zeus solo en la pieza\, los otros 3 en el living. Agua limpia y piedritas.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Comida de los gatos (10:00)
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+END:VCALENDAR
